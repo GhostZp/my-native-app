@@ -191,7 +191,6 @@ const useLike = () => {
   };
 
   const deleteLike = async (like_id: number, token: string) => {
-    // TODO: Send a DELETE request to /likes/:like_id with the token in the Authorization header.
     const fetchOptions = {
       method: 'DELETE',
       headers: {
@@ -205,14 +204,12 @@ const useLike = () => {
   };
 
   const getCountByMediaId = async (media_id: number) => {
-    // TODO: Send a GET request to /likes/count/:media_id to get the number of likes.
     return fetchData<{count: number}>(
       process.env.EXPO_PUBLIC_MEDIA_API + '/likes/count/' + media_id,
     );
   };
 
   const getUserLike = async (media_id: number, token: string) => {
-    // TODO: Send a GET request to /likes/bymedia/user/:media_id to get the user's like on the media.
     const fetchOptions = {
       method: 'GET',
       headers: {
